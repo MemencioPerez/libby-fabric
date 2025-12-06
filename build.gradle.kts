@@ -19,7 +19,7 @@ repositories {
 dependencies {
     compileOnly("net.fabricmc:fabric-loader:${properties["loader_version"]}")
     compileOnly("org.slf4j:slf4j-api:1.8.0-beta4")
-    implementation("xyz.kyngs.libby:libby-core:1.7.0")
+    implementation("xyz.kyngs.libby:libby-core:${properties["libby_core_version"]}")
 }
 
 val targetJavaVersion = 11
